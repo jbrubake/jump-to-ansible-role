@@ -1,0 +1,27 @@
+*jump-to-ansible-role.txt* Load the main task file for role under cursor
+
+Author:  Jeremy Brubaker <jbrubake@orionarts.io>
+License: Same terms as Vim itself (see |license|)
+
+Load the main task file for role under cursor
+
+==============================
+
+JumpToAnsibleRole()                                          *JumpToAnsibleRole()*
+
+    Open tasks/main.y[a]ml for the role under the cursor. The path to roles is
+    determined each time the function is called, using |GetRolesPath()|. If
+    your project uses ansible.cfg to set the role search path, Vim's working
+    directory must be the directory containing your ansible.cfg file.
+
+    Note: JumpToAnsibleRole is based on FindAnsibleRoleUnderCursor
+    (https://gist.github.com/mtyurt/3529a999af675a0aff00eb14ab1fdde3)
+
+GetRolesPath()                                                    *GetRolesPath()*
+
+    Return a string containing the current ansible role search path.
+
+
+==============================
+vim:tw=78:ts=8:ft=help:norl:
+
